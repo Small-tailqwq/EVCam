@@ -1,0 +1,14 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/*.class": true,
+    "**/build/": true,
+    ".gradle/": true
+  },
+  "search.exclude": {
+    "**/build/": true,
+    ".gradle/": true
+  }
+}
